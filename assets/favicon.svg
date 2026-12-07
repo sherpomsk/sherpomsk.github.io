@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Контур Логистик">
+  <rect width="64" height="64" rx="14" fill="#0c2338"/>
+  <g fill="#d3f05b" transform="translate(17 15) skewX(-16)">
+    <rect x="0" y="19" width="8" height="18" rx="2"/>
+    <rect x="12" y="10" width="8" height="27" rx="2"/>
+    <rect x="24" y="0" width="8" height="37" rx="2"/>
+  </g>
+</svg>
