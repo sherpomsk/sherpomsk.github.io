@@ -1,0 +1,328 @@
+
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/png" href="/assets/favicon2.png">
+
+  <title>Согласие на обработку персональных данных — Шерп</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #333;
+      background: #fff;
+    }
+
+    /* Верхняя строка */
+    .site-header {
+      width: 100%;
+      background: #858ee7;
+      border-bottom: 1px solid #eeeeee;
+      padding: 18px 5%;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .nav-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 25px;
+    }
+
+    /* Логотип */
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: #000;
+      text-decoration: none;
+      flex-shrink: 0;
+    }
+
+    .brand img {
+      width: 46px;
+      height: 46px;
+      display: block;
+      object-fit: contain;
+    }
+
+    /* Навигация */
+    .main-nav {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .main-nav a {
+      color: #000;
+      text-decoration: none;
+      font-size: 14px;
+      transition: color 0.2s;
+    }
+
+    .main-nav a:hover {
+      color: #c58b32;
+    }
+
+    /* Мобильное меню */
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: 1px solid #000;
+      border-radius: 4px;
+      padding: 8px;
+      cursor: pointer;
+    }
+
+    .menu-toggle span {
+      display: block;
+      width: 23px;
+      height: 2px;
+      background: #000;
+      margin: 5px 0;
+    }
+
+    /* Документ */
+    .document {
+      max-width: 1000px;
+      margin: 50px auto;
+      padding: 0 30px;
+      font-size: 16px;
+      line-height: 1.7;
+      color: #333;
+    }
+
+    .document h1 {
+      text-align: center;
+      font-size: 26px;
+      line-height: 1.35;
+      margin: 0 0 35px;
+      color: #222;
+    }
+
+    .document h2 {
+      text-align: center;
+      font-size: 21px;
+      line-height: 1.4;
+      margin: 0 0 30px;
+      color: #222;
+    }
+
+    .document p {
+      text-align: justify;
+      margin: 0 0 20px;
+    }
+
+    .document ul {
+      padding-left: 28px;
+      margin: -5px 0 25px;
+    }
+
+    .document li {
+      text-align: justify;
+      margin-bottom: 8px;
+    }
+
+    /* Мобильная версия */
+    @media (max-width: 850px) {
+      .nav-wrap {
+        flex-wrap: wrap;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .main-nav {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+        padding: 15px 0 5px;
+      }
+
+      .main-nav.open {
+        display: flex;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .document {
+        margin: 30px auto;
+        padding: 0 18px;
+        font-size: 15px;
+        line-height: 1.65;
+      }
+
+      .document h1 {
+        font-size: 21px;
+        margin-bottom: 28px;
+      }
+
+      .document h2 {
+        font-size: 19px;
+        margin-bottom: 22px;
+      }
+
+      .document p {
+        margin-bottom: 18px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Верхнее меню -->
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+
+      <!-- Логотип -->
+      <a class="brand" href="./index.html" aria-label="Шерп — главная">
+        <img src="/assets/favicon.png" alt="Шерп">
+      </a>
+
+      <!-- Кнопка мобильного меню -->
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Открыть меню"
+        aria-expanded="false"
+        onclick="toggleMenu(this)"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <!-- Разделы сайта -->
+      <nav class="main-nav" id="mainNav" aria-label="Основная навигация">
+
+        <a href="./index.html#services">Услуги</a>
+        <a href="./index.html#about">О компании</a>
+        <a href="./index.html#process">Как работаем</a>
+        <a href="./index.html#contacts">Контакты</a>
+
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- Документ -->
+  <section class="document">
+     <h2>Проверить и исправить</h2>
+
+    <h1>Согласие на обработку персональных данных</h1>
+
+  
+
+    <p>
+      Я, субъект персональных данных, свободно, своей волей и в своём
+      интересе даю согласие на обработку моих персональных данных
+      ООО «Шерп» (ОГРН 1215500007084, ИНН 5506188733, адрес:
+      644021, Омская область, г. Омск, ул. Маяковского, д. 82,
+      помещ. 7, литер Ж) — далее «Оператор», посредством заполнения
+      и отправки формы обратной связи на сайте sherpomsk.ru
+      (далее — Сайт), в том числе с использованием сервиса
+      «Яндекс Формы» (ООО «Яндекс», 119021, г. Москва,
+      ул. Льва Толстого, д. 16), в ходе которой осуществляются
+      сбор, запись, систематизация, накопление, хранение,
+      уточнение (обновление, изменение), извлечение, использование,
+      передача (предоставление, доступ) лицу, осуществляющему
+      обработку персональных данных по поручению Оператора,
+      обезличивание, блокирование, удаление и уничтожение моих
+      персональных данных — как с использованием средств
+      автоматизации, так и без их использования (смешанная обработка).
+    </p>
+
+    <p><strong>Перечень моих персональных данных:</strong></p>
+
+    <ul>
+      <li>фамилия, имя (при наличии — отчество);</li>
+      <li>номер телефона;</li>
+      <li>адрес электронной почты;</li>
+      <li>
+        иные сведения, указанные мной по собственной инициативе
+        в тексте заявки, в объёме, необходимом для достижения
+        целей обработки.
+      </li>
+    </ul>
+
+    <p><strong>Цели обработки моих персональных данных:</strong></p>
+
+    <ul>
+      <li>
+        рассмотрение заявки, направленной через форму обратной связи
+        на Сайте, уточнение стоимости услуг и подготовка ответа
+        на запрос;
+      </li>
+      <li>
+        заключение и исполнение договора на оказание услуг
+        ООО «Шерп».
+      </li>
+    </ul>
+
+    <p>
+      Оператор вправе поручить обработку моих персональных данных
+      ООО «Яндекс» в рамках сервиса «Яндекс Формы» в объёме,
+      необходимом для достижения указанных целей, с определением
+      перечня персональных данных, перечня действий с ними и
+      обязанности лица соблюдать конфиденциальность персональных данных.
+    </p>
+
+    <p>
+      <strong>Срок действия согласия:</strong> до достижения целей
+      обработки, но не более 3 (трёх) лет с даты дачи согласия,
+      либо до отзыва согласия мной.
+    </p>
+
+    <p>
+      <strong>Отзыв согласия:</strong> я могу в любой момент отозвать
+      настоящее согласие, направив заявление на адрес электронной
+      почты info@sherp55.ru либо по адресу регистрации Оператора,
+      указанному выше, а также воспользовавшись правом на подачу
+      мотивированного обращения об отзыве согласия в уполномоченный
+      орган по защите прав субъектов персональных данных.
+      Оператор прекращает обработку моих персональных данных и
+      уничтожает их в срок, не превышающий 30 дней с даты получения
+      отзыва, если иное не предусмотрено законодательством РФ.
+    </p>
+
+    <p>
+      Настоящее согласие дано в соответствии с Федеральным законом
+      от 27.07.2006 № 152-ФЗ «О персональных данных».
+    </p>
+
+  </section>
+
+  <!-- JavaScript -->
+  <script>
+    function toggleMenu(button) {
+      const menu = document.getElementById("mainNav");
+
+      menu.classList.toggle("open");
+
+      const isOpen = menu.classList.contains("open");
+
+      button.setAttribute("aria-expanded", isOpen);
+      button.setAttribute(
+        "aria-label",
+        isOpen ? "Закрыть меню" : "Открыть меню"
+      );
+    }
+  </script>
+
+</body>
+</html>
