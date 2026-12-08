@@ -407,8 +407,8 @@ h2 em {
 }
 .about-image {
   height: 445px;
-  width: 140%;
-  background: url("../assets/logistic2.png") 10% center/cover no-repeat;
+  width: 115%;
+  background: url("../assets/logistic2.png") center/contain no-repeat;
   filter: saturate(0.8);
   position: absolute;
   right: 0;
@@ -425,7 +425,7 @@ h2 em {
 }
 .experience-card {
   position: absolute;
-  left: 0;
+  left: -25px;
   top: 0;
   background: var(--accent);
   width: 100px;
@@ -434,6 +434,7 @@ h2 em {
   align-items: center;
   justify-content: center;
   gap: 8px;
+  z-index: 2;
 }
 .experience-card strong {
   font-size: 28px;
@@ -976,3 +977,55 @@ h2 em {
         grid-template-columns: 1fr;
       }
     }
+
+
+    /* Адаптация блока О компании */
+@media (max-width: 850px) {
+  .about-visual {
+    width: 100%;
+    min-height: 420px;
+    overflow: hidden;
+  }
+
+  .about-image {
+    width: 100%;
+    height: 390px;
+    right: 0;
+    background-position: center;
+  }
+
+  .experience-card {
+    left: 0;
+    top: 0;
+    bottom: auto;
+    width: 100px;
+    height: 100px;
+  }
+}
+
+/* Маленькие телефоны */
+@media (max-width: 520px) {
+  .about-visual {
+    min-height: 340px;
+  }
+
+  .about-image {
+    width: 100%;
+    height: 310px;
+  }
+
+  .experience-card {
+    left: 0;
+    top: 0;
+    width: 90px;
+    height: 90px;
+  }
+
+  .experience-card strong {
+    font-size: 32px;
+  }
+
+  .experience-card span {
+    font-size: 11px;
+  }
+}
