@@ -94,7 +94,7 @@ a {
   display: flex;
   align-items: center;
   gap: 31px;
-  font-size: 18px;
+  font-size: 14px;
 }
 .main-nav > a {
   opacity: 0.84;
@@ -407,8 +407,8 @@ h2 em {
 }
 .about-image {
   height: 445px;
-  width: 83%;
-  background: url("../assets/hero-logistics.jpg") 55% center/cover no-repeat;
+  width: 140%;
+  background: url("../assets/logistic2.png") 45% center/cover no-repeat;
   filter: saturate(0.8);
   position: absolute;
   right: 0;
@@ -426,17 +426,17 @@ h2 em {
 .experience-card {
   position: absolute;
   left: 0;
-  bottom: 42px;
+  top: 0;
   background: var(--accent);
-  width: 155px;
-  height: 155px;
+  width: 100px;
+  height: 100px;
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 8px;
 }
 .experience-card strong {
-  font-size: 58px;
+  font-size: 28px;
   line-height: 1;
   letter-spacing: -0.07em;
 }
