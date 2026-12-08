@@ -408,7 +408,7 @@ h2 em {
 .about-image {
   height: 445px;
   width: 140%;
-  background: url("../assets/logistic2.png") 45% center/cover no-repeat;
+  background: url("../assets/logistic2.png") 10% center/cover no-repeat;
   filter: saturate(0.8);
   position: absolute;
   right: 0;
