@@ -1,10 +1,10 @@
 :root {
-  --ink: #0c2338;
+  --ink: #2d3d4d;
   --muted: #687887;
-  --blue: #1272bd;
+  --blue: #bd1212;
   --sky: #eaf6fb;
   --line: #dce7ed;
-  --accent: #d3f05b;
+  --accent: #f05c5c;
   --white: #fff;
 }
 * {
@@ -608,7 +608,7 @@ h2 em {
   margin-top: 16px;
 }
 .site-footer {
-  background: #081a29;
+  background: #1e3141;
   color: #fff;
   padding: 34px 0;
 }
@@ -857,7 +857,7 @@ h2 em {
 }
 
 .service-card.active {
-  background: #1769e8 !important;
+  background: #f05c5c !important;
   color: #fff !important;
 }
 
