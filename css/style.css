@@ -73,6 +73,7 @@ a {
   gap: 3px;
   height: 28px;
   align-items: flex-end;
+  font-size: 50%;
 }
 .brand-mark i {
   display: block;
@@ -1008,6 +1009,8 @@ h2 em {
   .about-visual {
     min-height: 340px;
   }
+
+
 
   .about-image {
     width: 100%;
