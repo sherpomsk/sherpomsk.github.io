@@ -608,6 +608,11 @@ h2 em {
   line-height: 1.45;
   margin-top: 16px;
 }
+
+/* .container footer-grid {
+  display: flex;
+  justify-content: space-between;
+} */
 .site-footer {
   background: #081a29;
   color: #fff;
@@ -845,7 +850,7 @@ h2 em {
   margin-top: 30px;
 }
 
-@media (max-width: 370px) {
+@media (max-width: 420px) {
   .eyebrow.light {
     display: none;
   }
