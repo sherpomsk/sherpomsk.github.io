@@ -50,16 +50,17 @@ a {
   justify-content: space-between;
 }
 .brand {
-  display: inline-flex;
-  align-items: center;
-  gap: 11px;
-  letter-spacing: 0.08em;
+    display: inline-flex;
+    align-items: center;
+    gap: clamp(5px, 1vw, 12px);
+    letter-spacing: 0.08em;
+    flex-shrink: 1;
 }
 .brand strong {
-  font-size: 16px;
-  display: block;
-  line-height: 1;
-  font-weight: 800;
+    font-size: clamp(36px, 5vw, 91px);
+    display: block;
+    line-height: 1;
+    font-weight: 800;
 }
 .brand small {
   font-size: 8px;
@@ -69,11 +70,12 @@ a {
   opacity: 0.7;
 }
 .brand-mark {
-  display: flex;
-  gap: 3px;
-  height: 28px;
-  align-items: flex-end;
-  font-size: 50%;
+    display: flex;
+    align-items: center;
+}
+.brand-mark img {
+    width: clamp(35px, 5vw, 91px);
+    height: auto;
 }
 /* .brand-mark i {
   display: block;
