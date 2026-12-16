@@ -47,7 +47,7 @@
 
   // Замените ссылку на адрес созданной публичной Яндекс Формы.
   const yandexFormUrl =
-    "https://forms.yandex.ru/u/6b00589d974ab2a4b73b74e2?iframe=1";
+    "https://forms.yandex.ru/u/6b224665de8ec3ecdc6d229f?iframe=1";
   const modal = document.querySelector("[data-modal]");
   const frame = document.querySelector("[data-yandex-frame]");
   const openButtons = document.querySelectorAll("[data-open-form]");
