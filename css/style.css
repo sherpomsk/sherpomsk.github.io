@@ -75,7 +75,7 @@ a {
   align-items: flex-end;
   font-size: 50%;
 }
-.brand-mark i {
+/* .brand-mark i {
   display: block;
   width: 5px;
   background: var(--accent);
@@ -90,7 +90,7 @@ a {
 }
 .brand-mark i:nth-child(3) {
   height: 28px;
-}
+} */
 .main-nav {
   display: flex;
   align-items: center;
@@ -611,7 +611,7 @@ h2 em {
 
 /* .container footer-grid {
   display: flex;
-  justify-content: space-between;
+  flex: 1;
 } */
 .site-footer {
   background: #081a29;
@@ -620,7 +620,7 @@ h2 em {
 }
 .footer-grid {
   display: grid;
-  grid-template-columns: 1.2fr 0.8fr 1.1fr 0.8fr;
+  grid-template-columns: 1fr 1fr 1fr;
   align-items: center;
   gap: 25px;
 }
